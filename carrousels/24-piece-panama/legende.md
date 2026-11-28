@@ -1,6 +1,6 @@
 # 24-piece-panama
 
-J'ai monté une boîte au Panama. Elle s'est cassé la gueule.
+Ma boîte au Panama s'est cassé la gueule.
 
 Brutus ressort ce dossier à chaque nouvelle idée. Ça calme tout le monde. Surtout moi.
 
@@ -10,7 +10,9 @@ Alors j'ai rouvert le dossier moi-même. Ce qui a raté : la préparation. Ce qu
 
 Brutus avait agrafé « partir » et « rater » ensemble. Ce sont deux dossiers.
 
-👉 Commente : c'est quoi, ton Panama à toi ?
+Un échec ne dit pas « ne tente plus ». Il dit « pars avec un plan d'une page ». Pas avec dix ans de préparation.
+
+👉 Commente : quel vieil échec ton Brutus ressort pour que tu restes assis ?
 📩 Envoie-le à l'ami qui n'ose plus depuis son dernier échec.
 🔖 Enregistre-le pour la prochaine fois que ton Brutus parle.
 

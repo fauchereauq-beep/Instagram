@@ -2,13 +2,13 @@
 
 Einstein est sorti de mon frigo. Il était furieux.
 
-« La créativité, c'est l'intelligence qui s'amuse » ? Il ne l'a jamais dit. La phrase vient d'un article de Harvard Magazine de 1984 : « L'imagination n'est peut-être que l'intelligence qui s'amuse. » Einstein était mort depuis 29 ans.
+« La créativité, c'est l'intelligence qui s'amuse » ? Aucune trace qu'il l'ait dit. Einstein est mort en 1955.
 
-L'idée reste bonne : la créativité n'est pas réservée aux génies. Elle se réveille quand tu joues.
+La vraie phrase a été écrite par un type normal. Pas par un génie. C'est toute la morale.
 
 Source : Quote Investigator (2017).
 
-👉 Commente JEU quand tu as joué dix minutes sans but : dessin, chant, bricolage.
+👉 Dessine ton frigo 10 minutes, même mal. Puis commente JEU.
 📩 Envoie-le à l'ami qui dit « moi, je suis pas créatif ».
 🔖 Enregistre-le pour la prochaine fois que ton Brutus parle.
 

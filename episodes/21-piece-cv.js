@@ -3,7 +3,7 @@ const { vrai, nb, fl } = require('../src/vrai.js');
 module.exports = vrai({
   slug: '21-piece-cv', series: 'Pièces à conviction · 1/5', sign: 'TRIBUNAL DU SÉRIEUX', bg: '#1E1B3A', envoie: `l’ami qui «${nb}change tout le temps de voie${nb}»`,
   slides: [
-    { type: 'hook', text: `Dix métiers. Mon chimpanzé appelle ça ${fl('un casier.')}`, size: 84, c: `Moi, c’est Brutus. <b>Je tiens le casier.</b>`, cta: 'Lecture du casier →' },
+    { type: 'hook', text: `Dix métiers. Mon chimpanzé appelle ça ${fl('un casier.')}`, size: 84, label: false, c: `Moi, c’est Brutus. <b>Je tiens le casier.</b>`, cta: 'Lecture du casier →' },
     { type: 'doc', title: 'Casier professionnel', lines: ['Serveur', 'Majordome', 'Commercial', 'Horloger', 'Ramasseur de pommes', 'Menuisier', 'Couvreur', 'Opérateur d’outils dentaires', 'Patron au Panama (faillite)'], lineSize: 42, c: `Neuf. Et j'ai gardé le pire.`, cta: 'Le pire →' },
     { type: 'talk', c: `«${nb}Mettait des boîtes de café <b>dans une autre boîte</b>.${nb}»`, q: `C'était un vrai poste. J'étais bon.`, qm: 'smirk', cta: 'Le verdict →' },
     { type: 'low', c: `Verdict${nb}: <b>tu t'éparpilles</b>. Tu ne vas jamais au bout.`, q: `On me le dit depuis l'école.`, cta: 'Sauf que →' },

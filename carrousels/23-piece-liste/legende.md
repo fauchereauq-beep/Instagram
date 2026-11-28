@@ -10,7 +10,9 @@ Se préparer, c'est agréable : on a l'impression d'avancer sans rien risquer.
 
 On n'est jamais prêt. C'est commencer qui prépare.
 
-👉 Commente ta condition préalable préférée.
+Au dos de ma liste, il n'y a qu'une ligne : « 10 minutes. Mal. Aujourd'hui. »
+
+👉 Ce soir : 10 minutes, mal. Écris FAIT en commentaire quand c'est fait.
 📩 Envoie-le à l'ami qui « se lance après la formation ».
 🔖 Enregistre-le pour la prochaine fois que ton Brutus parle.
 

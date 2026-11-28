@@ -40,7 +40,7 @@ Chaque référence a été vérifiée avant publication (auteur, revue ou ouvrag
 - **43 Soupir cyclique** : Balban, M. Y. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. Essai randomisé, 108 participants, 5 minutes par jour.
   DOI 10.1016/j.xcrm.2022.100895 ; essai NCT05304000. Essai à distance de 28 jours, 4 groupes (soupir cyclique, respiration carrée, hyperventilation cyclique, méditation de pleine conscience). Volontaires en bonne santé, surtout des étudiants. Plus forte hausse des émotions positives et plus forte baisse du rythme respiratoire au repos avec le soupir cyclique ; l'anxiété baisse dans tous les groupes. Le communiqué de Stanford Medicine dit 111 volontaires, les autres sources 108 (vérifié le 28/11/2026 sans accès au texte intégral).
   L'usage « juste avant de se lancer » est la pratique de Quentin, pas un protocole testé.
-- **44 Einstein** : les « citations » des posters (« Sois toi-même », « Bois de l'eau »…) sont des gags signés « (?) ». Quote Investigator, « Creativity Is Intelligence Having Fun » (2 mars 2017) ; la formule dérive de George Scialabba, « Mindplay », *Harvard Magazine*, 1984 (date 1983 selon d'autres sources). Einstein est mort en 1955. Les répliques d'Einstein dans la BD sont de la fiction humoristique, pas des citations.
+- **44 Einstein** : les « citations » des posters (« Sois toi-même », « Bois de l'eau »…) sont des gags signés « (?) ». Quote Investigator, « Creativity Is Intelligence Having Fun » (2 mars 2017) ; la formule dérive de George Scialabba, « Mindplay », *Harvard Magazine*, 1984 (date 1983 selon d'autres sources). Einstein est mort en 1955. Les répliques d'Einstein dans la BD sont de la fiction humoristique, pas des citations. Phrase exacte : « Perhaps imagination is only intelligence having fun. » (G. Scialabba, « Mindplay », Harvard Magazine, mars 1984, critique de Frames of Mind de H. Gardner ; traduction de la BD). Quote Investigator ne trouve aucune trace chez Einstein. Einstein est mort le 18 avril 1955, soit presque 29 ans avant.
 - **45 La Fontaine** : « Le Meunier, son Fils et l'Âne », *Fables*, livre III, fable 1 (publiée en 1668). Morale citée vérifiée (dernier vers) : « Les gens en parleront, n'en doutez nullement. » Wikisource, éd. Barbin et éd. 1874 (vérifié le 28/11/2026 par recoupement). Commentaires et pseudos fictifs, ils paraphrasent la fable. Adaptation libre : chez La Fontaine, porter l'âne est le premier épisode, pas le dernier ; la fable finit sur « j'en veux faire à ma tête. Il le fit, et fit bien. »
 
 ## 55 — Le dimanche soir
@@ -51,3 +51,9 @@ Chaque référence a été vérifiée avant publication (auteur, revue ou ouvrag
 
 ## 21 — Pièces à conviction 1/5 : le CV
 - Aucune source externe : métiers et reproche « tu t'éparpilles » tirés de QUENTIN.md (vécu de Quentin). Les dix métiers = les 9 du casier (dont le Panama) + les boîtes de café. Vérifié le 28/11/2026.
+
+## 22 à 25 — Pièces à conviction 2/5 à 5/5 (vérifié le 28/11/2026)
+- **22 Répondeur** : aucune source externe ; phrases entendues tirées de QUENTIN.md (non attribuées nommément). « C'est ma voix » : à confirmer par Quentin.
+- **23 Liste** : aucune source externe ; excuses tirées de QUENTIN.md. « 10 minutes, mal, aujourd'hui » : pratique de Quentin, pas un protocole testé.
+- **24 Panama** : aucune source externe ; entreprise de tourisme au Panama, partie « à l'arrache » (QUENTIN.md).
+- **25 Cadre** : aucune source externe ; cabinet de magnétisme fermé (vécu, pas de la science). « Détendus, plus clairs » = retours des deux premières balades (QUENTIN.md).
