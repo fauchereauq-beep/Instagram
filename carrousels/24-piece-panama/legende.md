@@ -4,9 +4,11 @@ Ma boîte au Panama s'est cassé la gueule.
 
 Brutus ressort ce dossier à chaque nouvelle idée. Ça calme tout le monde. Surtout moi.
 
-J'étais parti à l'arrache, sans plan. Sa conclusion : « ne tente plus jamais rien ».
+Pendant un an et demi, j'ai conduit des touristes au Panama. Un jour, je promène la responsable Asie d'une grosse agence de voyages. Les plus beaux spots du pays. Au retour, ma voiture lâche. Dans un quartier chaud. 😂
 
-Alors j'ai rouvert le dossier moi-même. Ce qui a raté : la préparation. Ce qui a marché : j'ai osé partir.
+J'étais parti à l'arrache, sans plan. Conclusion de Brutus : « ne tente plus jamais rien ».
+
+Alors j'ai rouvert le dossier moi-même. Ce qui a raté : la voiture. Et le plan. Ce qui a marché : j'ai osé partir.
 
 Brutus avait agrafé « partir » et « rater » ensemble. Ce sont deux dossiers.
 

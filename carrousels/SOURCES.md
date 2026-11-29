@@ -53,7 +53,7 @@ Chaque référence a été vérifiée avant publication (auteur, revue ou ouvrag
 - Aucune source externe : métiers et reproche « tu t'éparpilles » tirés de QUENTIN.md (vécu de Quentin). Les dix métiers = les 9 du casier (dont le Panama) + les boîtes de café. Vérifié le 28/11/2026.
 
 ## 22 à 25 — Pièces à conviction 2/5 à 5/5 (vérifié le 28/11/2026)
-- **22 Répondeur** : aucune source externe ; phrases entendues tirées de QUENTIN.md (non attribuées nommément). « C'est ma voix » : à confirmer par Quentin.
+- **22 Répondeur** : aucune source externe ; phrases entendues tirées de QUENTIN.md (non attribuées nommément). « C'est ma voix » : confirmé par Quentin le 29/11/2026. Il relie « tu n'es pas parfait » au message contraignant « Sois parfait » de l'analyse transactionnelle (à vérifier avant toute citation).
 - **23 Liste** : aucune source externe ; excuses tirées de QUENTIN.md. « 10 minutes, mal, aujourd'hui » : pratique de Quentin, pas un protocole testé.
-- **24 Panama** : aucune source externe ; entreprise de tourisme au Panama, partie « à l'arrache » (QUENTIN.md).
+- **24 Panama** : aucune source externe ; entreprise de tourisme au Panama, partie « à l'arrache » (QUENTIN.md). Scène de la panne racontée par Quentin le 29/11/2026 : 1 an et demi à conduire des touristes ; panne au retour d'une excursion avec la responsable Asie d'une grosse agence.
 - **25 Cadre** : aucune source externe ; cabinet de magnétisme fermé (vécu, pas de la science). « Détendus, plus clairs » = retours des deux premières balades (QUENTIN.md).

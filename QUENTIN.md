@@ -21,3 +21,5 @@ Notes données par Quentin pour nourrir les carrousels. À compléter au fil des
 - **La balade déclic** : 1 h 30, à la Maison du Salève. Pour ceux qui ont un projet en tête mais sont bloqués, ou déjà en route mais dans le brouillard, qui doutent. Déroulé : repérer le blocage principal, l'analyser avec le corps, scènes d'impro (« je suis l'âme », « je suis le chimpanzé »), soin de magnétisme en lien avec la nature, point sur le système nerveux, défi final.
 - **Formats préférés** : les séries ; « Ils ont osé » ; ses propres histoires racontées avec autodérision (Crash-test).
 - **Humour** : Titeuf, Gaston Lagaffe, la répartie de François Damiens et de Laurent Baffie. Visuel souhaité : BD franco-belge avec un côté pop.
+- **Panama, la scène** : 1 an et demi à conduire des touristes. Le jour où il promène la responsable Asie d'une grosse agence de voyages sur les plus beaux spots, sa voiture lâche au retour dans un quartier chaud.
+- **« Tu n'es pas parfait donc tu ne peux pas »** : c'est devenu sa propre voix (lien avec le « Sois parfait » de l'analyse transactionnelle).
