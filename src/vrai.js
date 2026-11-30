@@ -24,7 +24,7 @@ const labelB = `<div class="abs" style="left:510px;top:436px;z-index:5;white-spa
 const bQ = (t, yb = 470, x = 40, w = 470) => bulle({ x, yb, w, to: tq(Q), text: t });
 
 const make = {
-  hook: (s, e) => scene(G.bgRays(C.soleil, '#FFD45E', 700, 1000), { arms: { l: 'hip', r: QA[s.arms] || 'chin' }, brows: 'sad', mouth: 'smirk', eyes: { px: 10 } },
+  hook: (s, e) => scene(G.bgRays(...(s.rays || [C.soleil, '#FFD45E']), 700, 1000), { arms: { l: 'hip', r: QA[s.arms] || 'chin' }, brows: 'sad', mouth: 'smirk', eyes: { px: 10 } },
     { arms: 'point', mouth: 'smirk', eyes: { px: -8, lid: 0.3 }, brows: 'sly' }, hook(s.text, { y: 130, size: s.size ? Math.min(s.size, 84) : 80 }) + bB(s.c, 660) + (s.label === false ? '' : labelB), e),
   doc: (s, e) => `${G.bgDark(e.bg || C.nuit)}
     <div class="abs" style="left:50px;top:140px;width:900px;background:${C.creme};border:7px solid ${I};box-shadow:14px 14px 0 rgba(0,0,0,.4);transform:rotate(-2deg);padding:30px 38px 34px;font-family:Poppins;font-weight:700;color:${I}">

@@ -1,6 +1,6 @@
 # 22-piece-repondeur
 
-« Tu rêves trop. » Mon chimpanzé a gardé le message.
+« Tu rêves trop. » Tu l'entends encore à 3 h du matin ?
 
 Tu t'éparpilles. Tu ne vas pas au bout. Tu n'as pas les diplômes. Tu n'as pas confiance. C'est nouveau, ça ne marchera pas.
 

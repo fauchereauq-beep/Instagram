@@ -3,7 +3,7 @@ const { vrai, nb, fl } = require('../src/vrai.js');
 module.exports = vrai({
   slug: '23-piece-liste', series: 'Pièces à conviction · 3/5', sign: 'CONDITIONS PRÉALABLES', bg: '#5B5675', envoie: `l’ami qui «${nb}se lance après la formation${nb}»`,
   slides: [
-    { type: 'hook', text: `Je me lance. Juste après avoir ${fl('refait mon site.')}`, size: 84, c: `Et après la formation.`, arms: 'fist', cta: 'La liste →' },
+    { type: 'hook', text: `Tu te lances ${fl('dès que tout est prêt.')}`, size: 84, rays: ['#9C8FE0', '#B2A7EE'], c: `Et après la formation.`, arms: 'fist', cta: 'La liste →' },
     { type: 'doc', title: 'À faire avant de commencer', lines: ['☐ Refaire le site', '☐ Perdre du poids', '☐ Finir la formation', '☐ Lire le livre', '☐ Ranger', '☐ Regarder le match'], c: `J'en ajoute une par jour.`, cta: 'Une de faite →' },
     { type: 'talk', first: 'q', q: `C'est bon${nb}! J'ai fini la formation.`, c: `Bravo. Il en existe une autre, <b>plus complète</b>.`, qm: 'smile', arms: 'fist', cta: 'La 47 →' },
     { type: 'low', c: `Condition 47${nb}: <b>être parfait</b>. T'en es où${nb}?`, q: `…Et au dos, il y a quoi${nb}?`, cta: 'Stop →' },

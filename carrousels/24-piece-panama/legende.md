@@ -1,6 +1,8 @@
 # 24-piece-panama
 
-Ma boîte au Panama s'est cassé la gueule.
+Ton vieil échec, tu le ressors à chaque fois ?
+
+Le mien : ma boîte au Panama s'est cassé la gueule.
 
 Brutus ressort ce dossier à chaque nouvelle idée. Ça calme tout le monde. Surtout moi.
 

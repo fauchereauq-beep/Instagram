@@ -47,6 +47,7 @@ Code : `src/v3.js` (`bulle`, `hook`, `fleche`, `narr`, `actions`).
 - Ordre de lecture : haut → bas, gauche → droite. Le narrateur (cartouche jaune) toujours en premier, en haut.
 
 **Couverture (planche 1)**
+- **Toujours en « tu »** (règle de Quentin, 30/11/2026) : la couverture tend un miroir au lecteur (« Tu te lances. Juste après avoir refait ton site. »). Le « je » et le vécu de Quentin viennent à l'intérieur, comme preuve.
 - Le moment le plus absurde de l'histoire, sans l'expliquer.
 - Une phrase de 5 à 7 mots en blanc à contour noir, qui ouvre une question : « Ce singe m'a fait perdre 6 mois. »
 - Le bouton « suite » pose la question que le lecteur se pose : « Qui est ce singe ? »

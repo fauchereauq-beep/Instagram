@@ -1,6 +1,8 @@
 # 23-piece-liste
 
-Je me lance. Juste après avoir refait mon site.
+Tu te lances dès que tout est prêt.
+
+Moi aussi. Juste après avoir refait mon site.
 
 Et la formation. Et perdre du poids. Et lire le livre. Et ranger. Et regarder le match.
 

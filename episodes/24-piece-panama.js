@@ -3,7 +3,7 @@ const { vrai, nb, fl } = require('../src/vrai.js');
 module.exports = vrai({
   slug: '24-piece-panama', series: 'Pièces à conviction · 4/5', sign: 'ARCHIVES DES ÉCHECS', bg: '#7A2E12', envoie: 'l’ami qui n’ose plus depuis son dernier échec',
   slides: [
-    { type: 'hook', text: `Ma boîte au Panama s’est ${fl('cassé la gueule.')}`, size: 84, c: `Pièce n°${nb}4. Ma préférée.`, cta: 'Il la ressort →' },
+    { type: 'hook', text: `Ton vieil échec, tu le ressors ${fl('à chaque fois&nbsp;?')}`, rays: ['#E86AA6', '#F08BBB'], size: 84, c: `Le nôtre${nb}? <b>Le Panama.</b>`, cta: 'Il la ressort →' },
     { type: 'talk', c: `À chaque idée, je la ressors. <b>Ça calme tout le monde.</b>`, q: `Surtout moi.`, cta: 'Les faits →' },
     { type: 'talk', first: 'q', q: `Je promène la responsable Asie d’une <b>grosse agence</b>.`, c: `Et ta voiture lâche… <b>dans un quartier chaud.</b>`, qm: 'small', cta: 'Sa conclusion →' },
     { type: 'low', c: `Conclusion${nb}: ne tente <b>plus jamais rien</b>. Reste assis.`, q: `Tu plaides ça à chaque fois.`, cta: 'Contre-enquête →' },

@@ -1,6 +1,8 @@
 # 25-piece-cadre
 
-Un cabinet, une plaque, une plante verte.
+Tu crois qu'il faut un bureau pour être sérieux ?
+
+Moi, j'avais un cabinet. Une porte, une plaque, une plante verte.
 
 Enfin un vrai métier, d'après Brutus. Avec une salle d'attente et des magazines de 2019.
 
