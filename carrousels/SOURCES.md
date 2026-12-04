@@ -57,3 +57,7 @@ Chaque référence a été vérifiée avant publication (auteur, revue ou ouvrag
 - **23 Liste** : aucune source externe ; excuses tirées de QUENTIN.md. « 10 minutes, mal, aujourd'hui » : pratique de Quentin, pas un protocole testé.
 - **24 Panama** : aucune source externe ; entreprise de tourisme au Panama, partie « à l'arrache » (QUENTIN.md). Scène de la panne racontée par Quentin le 29/11/2026 : 1 an et demi à conduire des touristes ; panne au retour d'une excursion avec la responsable Asie d'une grosse agence.
 - **25 Cadre** : aucune source externe ; cabinet de magnétisme fermé (vécu, pas de la science). « Détendus, plus clairs » = retours des deux premières balades (QUENTIN.md).
+
+## 61 à 65 — Les 5 voix (messages contraignants)
+- Kahler, T. & Capers, H. (1974). « The Miniscript ». *Transactional Analysis Journal*, 4(1), 26-42. Les 5 « drivers » : Be Perfect, Please Others, Try Hard, Be Strong, Hurry Up (en français : Sois parfait, Fais plaisir, Fais effort, Sois fort, Dépêche-toi). Voir aussi Kahler (1975), « Drivers: the key to the process script », TAJ 5(3). Vérifié le 04/12/2026 par recoupement (article original non consulté). Concept de l'analyse transactionnelle : présenté comme outil de lecture, pas comme science.
+- Vécu : brouillons, podcast, week-ends bien-être, cabinet, panne au Panama (QUENTIN.md). L'épisode 64 (message « Tu as dix minutes ? ») et le commentaire épinglé du 61 sont des scènes à faire confirmer par Quentin.
